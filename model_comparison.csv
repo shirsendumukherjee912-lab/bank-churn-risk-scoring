@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,CV ROC-AUC (5-Fold)
+Gradient Boosting,0.868,0.7871,0.4816,0.5976,0.869,0.8618
+XGBoost,0.8685,0.7927,0.4791,0.5972,0.8678,0.8615
+Random Forest,0.8725,0.8363,0.4644,0.5972,0.8618,0.8547
+Decision Tree,0.8595,0.7788,0.4324,0.5561,0.8386,0.8244
+Logistic Regression,0.806,0.5704,0.1892,0.2841,0.7735,0.7625
